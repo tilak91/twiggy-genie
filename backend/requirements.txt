@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pymongo
+pydantic
+pydantic-settings
+python-jose[cryptography]
+pwdlib[argon2]
+python-multipart
+groq
+mcp
+httpx
+pytest
+pytest-asyncio
+python-dotenv
+apscheduler>=3.10,<4
+slowapi
